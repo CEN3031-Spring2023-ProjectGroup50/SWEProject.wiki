@@ -1,1 +1,3 @@
-[test page]
+- How to set up issues
+- How to use the project view
+- Where API & UI documentation will reside
