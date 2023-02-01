@@ -2,6 +2,10 @@
 
 This article describes how this project team operates in GitHub.
 
+## Meeting cadence
+
+The SWErve team does a sprint review every other Thursday, then meets for quick check-ins every Thursday and Sunday. Collaboration throughout the week continues asynchronously and offline.
+
 ## Creating issues
 
 ### Issue types
