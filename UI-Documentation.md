@@ -1,0 +1,3 @@
+...To be refined...
+
+The frontend is built on **Angular** with **typescript**, and utilizes **Angular Material** for pre-built components and styles.
