@@ -4,7 +4,7 @@ This article describes how this project team operates in GitHub.
 
 ## Meeting cadence
 
-The SWErve team does a sprint review every other Thursday, then meets for quick check-ins every Thursday and Sunday. Collaboration throughout the week continues asynchronously and offline.
+The SWErve team holds a sprint planning meeting every other Thursday after the sprint is released, where user stories are selected and tasks are assigned for the next two weeks. We check-in for status updates and open questions every Thursday and Sunday, while collaboration throughout the week continues asynchronously offline through Discord. The Sunday before the sprint is due marks a code freeze where final updates are made to the repo and deadlines are set in preparation of deliverables. We also hold a brief retrospective to help us improve our rhythm in the next sprint.
 
 ## Creating issues
 
